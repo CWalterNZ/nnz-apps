@@ -6,7 +6,7 @@ Downloads for the Netball NZ Commercial team's desktop apps. Nothing to install:
 
 Puts a prospective partner's logo onto Netball NZ game imagery and exports a proposal PDF.
 
-[Download the latest version](https://github.com/CWalterNZ/nnz-apps/releases/tag/logo-changer-v1.0.0)
+[Download the latest version](https://github.com/CWalterNZ/nnz-apps/releases/tag/logo-changer-v1.0.1)
 
 - Mac with Apple silicon (M1 or newer): `Commercial-Logo-Changer-mac-arm64.zip`
 - Older Intel Mac: `Commercial-Logo-Changer-mac-x86_64.zip`
@@ -14,7 +14,7 @@ Puts a prospective partner's logo onto Netball NZ game imagery and exports a pro
 
 ## NNZ Sponsor Finder
 
-[Download the latest version](https://github.com/CWalterNZ/nnz-apps/releases/tag/sponsor-finder-v1.0.0)
+[Download the latest version](https://github.com/CWalterNZ/nnz-apps/releases/tag/sponsor-finder-v1.0.3)
 
 - Mac with Apple silicon (M1 or newer): `NNZ-Sponsor-Finder-mac-arm64.zip`
 - Windows: `NNZ-Sponsor-Finder-windows.zip`
